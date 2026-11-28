@@ -1,5 +1,3 @@
-<p align="center"><img src="res/nugget-tgc-logo.png" width="128" height="128" alt="nugget-tgc logo"></p>
-
 # nugget-tgc: a Tiger Game.com emulator
 
 nugget-tgc is a standalone emulator for the Tiger Game.com (1997) that runs on Windows, Linux and macOS.
@@ -318,16 +316,14 @@ Tested on the real firmware with 19 games: Lights Out, Sonic Jam, Tiger Casino, 
 
 **Still open:**
 - **The exact LCD refresh rate.** nugget-tgc uses MAME's provisional formula (49 Hz at 4.9152 MHz); the datasheet formula suggests about 74 Hz. Game speed doesn't depend on it.
-- **Sonic Jam's TIME counter** now runs at about 1.18× real time (it was 2.4×). That may be the game itself. On real hardware, timing 0:00 → 1:00 would settle it: about 51 s means nugget-tgc is exact.
 - CPU cycle counts are MAME's educated guesses.
 - The two wavetable channels don't sound quite like the real thing. The SG2 noise channel is a guess; disable it with `--noise off`.
 - The CPU starting at 1/32 speed after reset (until the firmware's clock-switch STOP) isn't emulated. It only affects the first few milliseconds.
-- On the main menu, the A button highlights CARTRIDGE but doesn't launch the game. Tap it with the stylus: the mouse, or a controller's right stick plus RB.
 
 ## Licence
 
 BSD-3-Clause. See `LICENSE`. Copyright of the original driver belongs to Wilbert Pol, Robbbert and the MAME team.
 
-## Dump problems
+## Disclaimer
 
-A `.bin` that is larger than 2 MB, or that starts with repeated `EF BF BD` bytes, has been passed through a text-mode tool. Every byte of 0x80 or above has been replaced by the Unicode replacement character, and the file can't be repaired. Get a fresh copy of the original dump.
+This emulator was created with assistance and development by Claude.ai.
